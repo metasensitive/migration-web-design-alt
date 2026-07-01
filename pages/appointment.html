@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="title.appointment">Запись на приём — Отделение по вопросам миграции, Омск</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="skip">Перейти к содержимому</a>
+
+  <div class="info-banner" data-info-banner>
+    <div class="container">
+      <svg class="icon info-banner__icon" width="18" height="18" aria-hidden="true"><use href="#info" /></svg>
+      <span class="info-banner__text" data-i18n="infobanner.text">Это учебный прототип для практики ПМ.08 — не официальный сайт госуслуг.</span>
+      <button class="info-banner__close" type="button" data-info-close data-i18n-aria="infobanner.close" aria-label="Скрыть"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#close" /></svg></button>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container">
+      <span class="topbar__info" data-i18n="topbar.phone">Горячая линия: 8 (3812) 00-00-00</span>
+      <div class="topbar__tools">
+        <button class="contrast-toggle" type="button" aria-pressed="false"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#globe" /></svg> <span data-i18n="topbar.contrast">Версия для слабовидящих</span></button>
+        <button class="mic-btn contrast-toggle" type="button" data-voice data-i18n-aria="topbar.voice" aria-label="Голос"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#mic" /></svg></button>
+        <div class="lang-switch" role="group" data-i18n-aria="lang.aria" aria-label="Выбор языка">
+          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header__main">
+      <a class="brand" href="../index.html" aria-label="Отделение по вопросам миграции">
+        <svg class="brand__emblem" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="11" fill="#0d4cd3" />
+          <path d="M13 22c4 0 6-3 9-3s4 2 9-1c-2 7-6 10-9 10s-7-2-9-6z" fill="#fff" />
+          <path d="M13 22c4 0 6-3 9-3s4 2 9-1c0-1 0-2-.3-3-4 2-5 1-8.7 1s-6 3-9 3c0 1 0 2 0 2z" fill="#ee3d48" />
+        </svg>
+        <span class="brand__text">
+          <span class="brand__title" data-i18n="brand.title">Отделение по вопросам миграции</span>
+          <span class="brand__sub" data-i18n="brand.sub">УМВД России по г. Омску</span>
+        </span>
+      </a>
+      <form class="header__search" role="search" data-search-form>
+        <input class="input" type="search" data-i18n-ph="search.ph" data-i18n-aria="search.aria" placeholder="Поиск услуг и информации" aria-label="Поиск по сайту" />
+        <button type="submit" aria-label="Найти"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#search" /></svg></button>
+      </form>
+      <div class="header__actions">
+        <a class="btn btn--secondary btn--sm btn--pill" href="account.html"><svg class="icon" aria-hidden="true"><use href="#login" /></svg> <span data-i18n="login">Войти</span></a>
+        <button class="nav-toggle" type="button" data-i18n-aria="menu.aria" aria-label="Меню" aria-expanded="false" aria-controls="main-nav"><svg class="icon" aria-hidden="true"><use href="#menu" /></svg></button>
+      </div>
+    </div>
+    <div class="header__nav">
+      <div class="container">
+        <nav class="nav" id="main-nav" data-i18n-aria="nav.aria" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="../index.html" data-i18n="nav.home">Главная</a></li>
+            <li><a class="nav__link" href="application.html" data-i18n="nav.application">Подать заявление</a></li>
+            <li><a class="nav__link" href="appointment.html" aria-current="page" data-i18n="nav.appointment">Запись на приём</a></li>
+            <li><a class="nav__link" href="status.html" data-i18n="nav.status">Проверка статуса</a></li>
+            <li><a class="nav__link" href="calculator.html" data-i18n="nav.calculator">Калькулятор пошлин</a></li>
+            <li><a class="nav__link" href="account.html" data-i18n="nav.account">Личный кабинет</a></li>
+            <li><a class="nav__link" href="faq.html" data-i18n="nav.faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-head">
+    <div class="container">
+      <ul class="breadcrumbs">
+        <li><a href="../index.html" data-i18n="crumb.home">Главная</a></li>
+        <li data-i18n="appt.crumb">Запись на приём</li>
+      </ul>
+      <h1 data-i18n="appt.head.title">Онлайн-запись на приём</h1>
+      <p data-i18n="appt.head.desc">Выберите дату в календаре, затем свободное время. Приём в будние дни.</p>
+    </div>
+  </div>
+
+  <main id="main" class="section">
+    <div class="container">
+      <div class="booking booking--reverse">
+        <div>
+          <div class="calendar" data-calendar>
+            <div class="calendar__head">
+              <button class="calendar__nav" type="button" data-prev-month data-i18n-aria="appt.prevmonth" aria-label="Предыдущий месяц"><svg class="icon" aria-hidden="true"><use href="#chevron-left" /></svg></button>
+              <span class="calendar__title">—</span>
+              <button class="calendar__nav" type="button" data-next-month data-i18n-aria="appt.nextmonth" aria-label="Следующий месяц"><svg class="icon" aria-hidden="true"><use href="#chevron-right" /></svg></button>
+            </div>
+            <div class="calendar__grid"></div>
+          </div>
+          <h3 class="mt-6 mb-2" data-i18n="appt.freetime">Свободное время</h3>
+          <div class="slots" data-slots></div>
+        </div>
+
+        <aside class="booking__summary">
+          <h3 data-i18n="appt.summary.title">Ваша запись</h3>
+          <dl>
+            <dt data-i18n="appt.summary.service">Услуга</dt><dd data-i18n="appt.summary.service.val">Подача документов</dd>
+            <dt data-i18n="appt.summary.date">Дата</dt><dd data-summary-date>—</dd>
+            <dt data-i18n="appt.summary.time">Время</dt><dd data-summary-time>—</dd>
+            <dt data-i18n="appt.summary.addr">Адрес</dt><dd data-i18n="appt.summary.addr.val">г. Омск, ул. Примерная, 1</dd>
+          </dl>
+          <button class="btn btn--primary btn--block" type="button" data-confirm disabled><svg class="icon" aria-hidden="true"><use href="#check" /></svg> <span data-i18n="appt.confirm">Подтвердить запись</span></button>
+          <p class="text-muted mt-4" style="font-size:.8rem" data-i18n="appt.summary.note">Талон с QR-кодом придёт на e-mail.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><h4 data-i18n="brand.title">Отделение по вопросам миграции</h4><p data-i18n="footer.about.text">УМВД России по г. Омску. Электронные госуслуги в сфере миграции.</p></div>
+        <div><h4 data-i18n="footer.col.services">Услуги</h4><ul>
+          <li><a href="application.html" data-i18n="nav.application">Подать заявление</a></li>
+          <li><a href="appointment.html" data-i18n="nav.appointment">Запись на приём</a></li>
+          <li><a href="status.html" data-i18n="nav.status">Проверка статуса</a></li>
+          <li><a href="calculator.html" data-i18n="nav.calculator">Калькулятор пошлин</a></li>
+        </ul></div>
+        <div><h4 data-i18n="footer.col.info">Информация</h4><ul>
+          <li><a href="faq.html" data-i18n="nav.faq">Вопросы и ответы</a></li>
+          <li><a href="account.html" data-i18n="nav.account">Личный кабинет</a></li>
+        </ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n-html="footer.copy">© <span data-year>2026</span> УМВД России по г. Омску. Все права защищены.</span>
+        <span data-i18n="footer.disclaimer.short">Учебный проект (практика ПМ.08).</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/i18n-dict.js"></script>
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/calendar.js"></script>
+  <script src="../assets/js/hints.js"></script>
+  <script src="../assets/js/stubs.js"></script>
+</body>
+</html>

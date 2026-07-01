@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="title.application">Подача заявления — Отделение по вопросам миграции, Омск</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="skip">Перейти к содержимому</a>
+
+  <div class="info-banner" data-info-banner>
+    <div class="container">
+      <svg class="icon info-banner__icon" width="18" height="18" aria-hidden="true"><use href="#info" /></svg>
+      <span class="info-banner__text" data-i18n="infobanner.text">Это учебный прототип для практики ПМ.08 — не официальный сайт госуслуг.</span>
+      <button class="info-banner__close" type="button" data-info-close data-i18n-aria="infobanner.close" aria-label="Скрыть уведомление"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#close" /></svg></button>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container">
+      <span class="topbar__info" data-i18n="topbar.phone">Горячая линия: 8 (3812) 00-00-00</span>
+      <div class="topbar__tools">
+        <button class="contrast-toggle" type="button" aria-pressed="false"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#globe" /></svg> <span data-i18n="topbar.contrast">Версия для слабовидящих</span></button>
+        <button class="mic-btn contrast-toggle" type="button" data-voice data-i18n-aria="topbar.voice" aria-label="Голос"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#mic" /></svg></button>
+        <div class="lang-switch" role="group" data-i18n-aria="lang.aria" aria-label="Выбор языка">
+          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header__main">
+      <a class="brand" href="../index.html" aria-label="Отделение по вопросам миграции">
+        <svg class="brand__emblem" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="11" fill="#0d4cd3" />
+          <path d="M13 22c4 0 6-3 9-3s4 2 9-1c-2 7-6 10-9 10s-7-2-9-6z" fill="#fff" />
+          <path d="M13 22c4 0 6-3 9-3s4 2 9-1c0-1 0-2-.3-3-4 2-5 1-8.7 1s-6 3-9 3c0 1 0 2 0 2z" fill="#ee3d48" />
+        </svg>
+        <span class="brand__text">
+          <span class="brand__title" data-i18n="brand.title">Отделение по вопросам миграции</span>
+          <span class="brand__sub" data-i18n="brand.sub">УМВД России по г. Омску</span>
+        </span>
+      </a>
+      <form class="header__search" role="search" data-search-form>
+        <input class="input" type="search" data-i18n-ph="search.ph" data-i18n-aria="search.aria" placeholder="Поиск услуг и информации" aria-label="Поиск по сайту" />
+        <button type="submit" aria-label="Найти"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#search" /></svg></button>
+      </form>
+      <div class="header__actions">
+        <a class="btn btn--secondary btn--sm btn--pill" href="account.html"><svg class="icon" aria-hidden="true"><use href="#login" /></svg> <span data-i18n="login">Войти</span></a>
+        <button class="nav-toggle" type="button" data-i18n-aria="menu.aria" aria-label="Меню" aria-expanded="false" aria-controls="main-nav"><svg class="icon" aria-hidden="true"><use href="#menu" /></svg></button>
+      </div>
+    </div>
+    <div class="header__nav">
+      <div class="container">
+        <nav class="nav" id="main-nav" data-i18n-aria="nav.aria" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="../index.html" data-i18n="nav.home">Главная</a></li>
+            <li><a class="nav__link" href="application.html" aria-current="page" data-i18n="nav.application">Подать заявление</a></li>
+            <li><a class="nav__link" href="appointment.html" data-i18n="nav.appointment">Запись на приём</a></li>
+            <li><a class="nav__link" href="status.html" data-i18n="nav.status">Проверка статуса</a></li>
+            <li><a class="nav__link" href="calculator.html" data-i18n="nav.calculator">Калькулятор пошлин</a></li>
+            <li><a class="nav__link" href="account.html" data-i18n="nav.account">Личный кабинет</a></li>
+            <li><a class="nav__link" href="faq.html" data-i18n="nav.faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-head">
+    <div class="container">
+      <ul class="breadcrumbs">
+        <li><a href="../index.html" data-i18n="crumb.home">Главная</a></li>
+        <li data-i18n="app.crumb">Подача заявления</li>
+      </ul>
+      <h1 data-i18n="app.head.title">Подача заявления на РВП / ВНЖ</h1>
+      <p data-i18n-html="app.head.desc">Заполните анкету в три шага. Поля со звёздочкой обязательны.</p>
+    </div>
+  </div>
+
+  <main id="main" class="section">
+    <div class="container">
+      <div class="layout-sidebar layout-sidebar--left">
+        <div>
+          <ol class="stepper">
+            <li class="stepper__item is-active" data-i18n="app.stepper1">1. Тип услуги</li>
+            <li class="stepper__item" data-i18n="app.stepper2">2. Личные данные</li>
+            <li class="stepper__item" data-i18n="app.stepper3">3. Документы</li>
+          </ol>
+
+          <form data-validate data-multistep data-success-key="app.success" novalidate>
+            <section class="form-step card">
+              <h3 class="mb-4" data-i18n="app.step1.title">Выберите услугу</h3>
+              <div class="field">
+                <label class="field__label" for="service"><span data-i18n="app.service.label">Вид услуги</span> <span class="req">*</span>
+                  <span class="hint-wrap"><button class="hint" type="button" aria-label="Подсказка"><svg class="icon" aria-hidden="true"><use href="#info" /></svg></button><span class="tooltip" role="tooltip" hidden data-i18n="hint.rvp">РВП — разрешение на временное проживание.</span></span>
+                </label>
+                <select class="select" id="service" data-rules="required">
+                  <option value="" data-i18n="app.service.opt0">— выберите —</option>
+                  <option data-i18n="app.service.rvp">Разрешение на временное проживание (РВП)</option>
+                  <option data-i18n="app.service.vnj">Вид на жительство (ВНЖ)</option>
+                  <option data-i18n="app.service.citizenship">Приём в гражданство РФ</option>
+                  <option data-i18n="app.service.patent">Патент на работу</option>
+                </select>
+                <span class="field__error"></span>
+              </div>
+              <div class="field">
+                <label class="field__label"><span data-i18n="app.ground.label">Основание для подачи</span> <span class="req">*</span>
+                  <span class="hint-wrap"><button class="hint" type="button" aria-label="Подсказка"><svg class="icon" aria-hidden="true"><use href="#info" /></svg></button><span class="tooltip" role="tooltip" hidden data-i18n="hint.ground">Основание определяет пакет документов.</span></span>
+                </label>
+                <label class="choice"><input type="radio" name="ground" /> <span data-i18n="app.ground.marriage">По браку с гражданином РФ</span></label>
+                <label class="choice"><input type="radio" name="ground" /> <span data-i18n="app.ground.birth">По рождению на территории РФ</span></label>
+                <label class="choice"><input type="radio" name="ground" /> <span data-i18n="app.ground.quota">По квоте</span></label>
+                <label class="choice"><input type="radio" name="ground" /> <span data-i18n="app.ground.other">Иное основание</span></label>
+              </div>
+              <div class="form-actions">
+                <span></span>
+                <button class="btn btn--primary" type="button" data-next><span data-i18n="common.next">Далее</span> <svg class="icon" aria-hidden="true"><use href="#arrow-right" /></svg></button>
+              </div>
+            </section>
+
+            <section class="form-step card" hidden>
+              <h3 class="mb-4" data-i18n="app.step2.title">Личные данные</h3>
+              <div class="cols-2">
+                <div class="field"><label class="field__label" for="lastname"><span data-i18n="app.lastname">Фамилия</span> <span class="req">*</span></label><input class="input" id="lastname" type="text" data-rules="required|minlen:2" /><span class="field__error"></span></div>
+                <div class="field"><label class="field__label" for="firstname"><span data-i18n="app.firstname">Имя</span> <span class="req">*</span></label><input class="input" id="firstname" type="text" data-rules="required|minlen:2" /><span class="field__error"></span></div>
+              </div>
+              <div class="cols-2">
+                <div class="field"><label class="field__label" for="birth"><span data-i18n="app.birth">Дата рождения</span> <span class="req">*</span></label><input class="input" id="birth" type="text" inputmode="numeric" placeholder="ДД.ММ.ГГГГ" data-mask="date" data-rules="required|date" /><span class="field__error"></span></div>
+                <div class="field"><label class="field__label" for="passport"><span data-i18n="app.passport">Паспорт (серия и номер)</span> <span class="req">*</span></label><input class="input" id="passport" type="text" inputmode="numeric" placeholder="0000 000000" data-mask="passport" data-rules="required|passport" /><span class="field__error"></span></div>
+              </div>
+              <div class="cols-2">
+                <div class="field"><label class="field__label" for="app-phone"><span data-i18n="app.phone">Телефон</span> <span class="req">*</span></label><input class="input" id="app-phone" type="tel" placeholder="+7 (___) ___-__-__" data-mask="phone" data-rules="required|phone" /><span class="field__error"></span></div>
+                <div class="field"><label class="field__label" for="email"><span data-i18n="app.email">E-mail</span> <span class="req">*</span></label><input class="input" id="email" type="email" placeholder="you@example.com" data-rules="required|email" /><span class="field__error"></span></div>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn--ghost" type="button" data-prev data-i18n="common.back">Назад</button>
+                <button class="btn btn--primary" type="button" data-next><span data-i18n="common.next">Далее</span> <svg class="icon" aria-hidden="true"><use href="#arrow-right" /></svg></button>
+              </div>
+            </section>
+
+            <section class="form-step card" hidden>
+              <h3 class="mb-4" data-i18n="app.step3.title">Документы и фото</h3>
+              <div class="photo-hint mb-4">
+                <div class="photo-frame" aria-hidden="true"></div>
+                <div>
+                  <strong data-i18n="app.photohint.title">Как правильно загрузить фото</strong>
+                  <p class="text-muted" style="margin:0" data-i18n="app.photohint.text">Лицо в центре кадра, нейтральный фон, 35×45 мм.</p>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="photo"><span data-i18n="app.photo.label">Фотография 35×45 мм</span> <span class="req">*</span>
+                  <span class="hint-wrap"><button class="hint" type="button" aria-label="Подсказка"><svg class="icon" aria-hidden="true"><use href="#info" /></svg></button><span class="tooltip" role="tooltip" hidden data-i18n="hint.photo">Требования к фото.</span></span>
+                </label>
+                <input class="input" id="photo" type="file" accept="image/*" data-rules="required" />
+                <span class="field__hint" data-i18n="app.photo.hint">Форматы: JPG, PNG. До 5 МБ.</span>
+                <span class="field__error"></span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="docs" data-i18n="app.docs.label">Сканы документов</label>
+                <input class="input" id="docs" type="file" accept="image/*,.pdf" multiple />
+                <span class="field__hint" data-i18n="app.docs.hint">Паспорт, миграционная карта, справки.</span>
+              </div>
+              <div class="field">
+                <label class="choice"><input type="checkbox" data-rules="required" /> <span><span data-i18n="app.consent">Согласен на обработку персональных данных</span> <span class="req">*</span></span></label>
+                <span class="field__error" data-i18n="app.consent.err">Необходимо согласие на обработку данных</span>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn--ghost" type="button" data-prev data-i18n="common.back">Назад</button>
+                <button class="btn btn--primary" type="submit" data-i18n="app.submit">Отправить заявление</button>
+              </div>
+            </section>
+          </form>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3 class="mb-2" data-i18n="app.side.help.title">Нужна помощь?</h3>
+            <p class="text-muted" data-i18n="app.side.help.text">Воспользуйтесь калькулятором и запишитесь на приём.</p>
+            <a class="btn btn--ghost btn--block mt-4" href="calculator.html" data-i18n="app.side.help.calc">Калькулятор пошлин</a>
+            <a class="btn btn--secondary btn--block mt-4" href="appointment.html" data-i18n="app.side.help.book">Записаться на приём</a>
+          </div>
+          <div class="card mt-4">
+            <span class="proto-tag" data-i18n="proto.tag">прототип</span>
+            <h3 class="mt-4 mb-2" data-i18n="app.side.pay.title">Онлайн-оплата</h3>
+            <p class="text-muted" data-i18n="app.side.pay.text">Оплатите госпошлину сразу после подачи.</p>
+            <button class="btn btn--primary btn--block mt-4" type="button" data-pay-open><svg class="icon" aria-hidden="true"><use href="#card" /></svg> <span data-i18n="app.side.pay.btn">Оплатить пошлину</span></button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h4 data-i18n="brand.title">Отделение по вопросам миграции</h4>
+          <p data-i18n="footer.about.text">УМВД России по г. Омску. Электронные госуслуги в сфере миграции.</p>
+          <p data-i18n-html="footer.address"><strong>Адрес:</strong> г. Омск, ул. Примерная, д. 1</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.col.services">Услуги</h4>
+          <ul>
+            <li><a href="application.html" data-i18n="nav.application">Подать заявление</a></li>
+            <li><a href="appointment.html" data-i18n="nav.appointment">Запись на приём</a></li>
+            <li><a href="status.html" data-i18n="nav.status">Проверка статуса</a></li>
+            <li><a href="calculator.html" data-i18n="nav.calculator">Калькулятор пошлин</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.col.info">Информация</h4>
+          <ul>
+            <li><a href="faq.html" data-i18n="nav.faq">Вопросы и ответы</a></li>
+            <li><a href="account.html" data-i18n="nav.account">Личный кабинет</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n-html="footer.copy">© <span data-year>2026</span> УМВД России по г. Омску. Все права защищены.</span>
+        <span data-i18n="footer.disclaimer.short">Учебный проект (практика ПМ.08).</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модалка оплаты -->
+  <div class="modal" data-pay-modal hidden>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="pay-title">
+      <div class="modal__head">
+        <h3 id="pay-title"><span data-i18n="pay.title">Оплата госпошлины</span> <span class="proto-tag" data-i18n="proto.tag">прототип</span></h3>
+        <button class="modal__close" type="button" data-pay-close data-i18n-aria="pay.close" aria-label="Закрыть"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#close" /></svg></button>
+      </div>
+      <div class="pay-card-mock">
+        <div style="font-size:.75rem;opacity:.7" data-i18n="pay.card.label">Банковская карта</div>
+        <div style="font-size:1.1rem;margin-top:8px">**** **** **** 4242</div>
+      </div>
+      <div class="field">
+        <label class="field__label" for="card-num" data-i18n="pay.cardnum.label">Номер карты</label>
+        <input class="input" id="card-num" type="text" inputmode="numeric" data-pay-num data-mask="card" data-i18n-ph="pay.cardnum.ph" placeholder="0000 0000 0000 0000" />
+        <span class="field__error"></span>
+      </div>
+      <div class="cols-2">
+        <div class="field">
+          <label class="field__label" for="card-exp" data-i18n="pay.exp.label">Срок</label>
+          <input class="input" id="card-exp" type="text" inputmode="numeric" data-pay-exp data-mask="expiry" data-i18n-ph="pay.exp.ph" placeholder="ММ/ГГ" />
+          <span class="field__error"></span>
+        </div>
+        <div class="field">
+          <label class="field__label" for="card-cvv"><span data-i18n="pay.cvv.label">CVV</span>
+            <span class="hint-wrap"><button class="hint" type="button" aria-label="Подсказка"><svg class="icon" aria-hidden="true"><use href="#info" /></svg></button><span class="tooltip" role="tooltip" hidden data-i18n="hint.cvv">CVV — три цифры на обороте карты.</span></span>
+          </label>
+          <input class="input" id="card-cvv" type="text" inputmode="numeric" data-pay-cvv data-mask="digits" data-i18n-ph="pay.cvv.ph" placeholder="•••" />
+          <span class="field__error"></span>
+        </div>
+      </div>
+      <div class="field">
+        <label class="field__label" for="card-holder" data-i18n="pay.holder.label">Держатель карты</label>
+        <input class="input" id="card-holder" type="text" data-pay-holder data-i18n-ph="pay.holder.ph" placeholder="IVAN PETROV" style="text-transform:uppercase" />
+        <span class="field__error"></span>
+      </div>
+      <button class="btn btn--primary btn--block" type="button" data-pay-submit data-i18n="pay.submit">Оплатить 1 600 ₽</button>
+      <p class="text-muted text-center mt-4" style="font-size:.8rem" data-i18n="pay.note">Демо-режим. Реальная оплата не производится.</p>
+    </div>
+  </div>
+
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/i18n-dict.js"></script>
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/validation.js"></script>
+  <script src="../assets/js/hints.js"></script>
+  <script src="../assets/js/stubs.js"></script>
+</body>
+</html>

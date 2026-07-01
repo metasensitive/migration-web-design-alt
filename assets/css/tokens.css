@@ -1,0 +1,112 @@
+/* ==========================================================================
+   tokens.css — Дизайн-токены. Стиль «под Госуслуги»:
+   яркий синий, светлый фон, крупные скругления, воздух.
+   ========================================================================== */
+
+:root {
+  /* --- Бренд --- */
+  --gu-blue: #0d4cd3;          /* основной синий */
+  --gu-blue-600: #0a3cb0;      /* hover */
+  --gu-blue-700: #09308a;
+  --gu-blue-050: #eaf0ff;      /* светлая подложка */
+  --gu-red: #ee3d48;           /* акцент / ошибки */
+  --gu-red-050: #fdeced;
+  --gu-green: #26b364;
+  --gu-green-050: #e7f7ee;
+  --gu-amber: #f5a623;
+  --gu-amber-050: #fdf1dc;
+
+  /* совместимость с общими именами компонентов */
+  --color-primary: var(--gu-blue);
+  --color-primary-600: var(--gu-blue-600);
+  --color-accent: var(--gu-red);
+
+  /* --- Поверхности и текст --- */
+  --surface: #ffffff;
+  --bg: #f2f3f7;
+  --bg-alt: #e9ebf1;
+  --text: #1c1c1e;
+  --text-invert: #ffffff;
+  --muted: #5c6370;
+  --border: #e3e6ec;
+
+  /* статусы (подложки/текст) */
+  --success: var(--gu-green);
+  --success-bg: var(--gu-green-050);
+  --warning: #b9770a;
+  --warning-bg: var(--gu-amber-050);
+  --error: var(--gu-red);
+  --error-bg: var(--gu-red-050);
+  --info: var(--gu-blue);
+  --info-bg: var(--gu-blue-050);
+
+  /* --- Типографика --- */
+  --font-base: 'PT Sans', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  --fs-hero: 2.5rem;    /* 40px */
+  --fs-h1: 2.125rem;    /* 34px */
+  --fs-h2: 1.625rem;    /* 26px */
+  --fs-h3: 1.25rem;     /* 20px */
+  --fs-h4: 1.0625rem;   /* 17px */
+  --fs-body: 1rem;      /* 16px */
+  --fs-small: 0.875rem; /* 14px */
+  --lh-tight: 1.2;
+  --lh-base: 1.55;
+
+  /* --- Отступы --- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  /* --- Скругления (крупнее, чем в 1-м проекте) --- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* --- Тени (мягкие) --- */
+  --shadow-sm: 0 2px 8px rgba(28, 40, 84, 0.06);
+  --shadow-md: 0 8px 24px rgba(28, 40, 84, 0.08);
+  --shadow-lg: 0 16px 48px rgba(28, 40, 84, 0.14);
+
+  /* --- Контейнер --- */
+  --container-max: 1216px;
+  --container-pad: var(--space-4);
+
+  /* --- Переходы --- */
+  --t-fast: 0.15s ease;
+  --t-base: 0.25s ease;
+
+  /* --- z-index --- */
+  --z-header: 100;
+  --z-dropdown: 200;
+  --z-tooltip: 900;
+  --z-modal: 1000;
+  --z-toast: 1100;
+}
+
+/* ==========================================================================
+   Тема высокой контрастности (data-theme="contrast" на <html>)
+   ========================================================================== */
+:root[data-theme='contrast'] {
+  --gu-blue: #003bbf;
+  --gu-blue-600: #002a8a;
+  --gu-blue-050: #ffffff;
+  --gu-red: #d8001f;
+  --color-primary: #000000;
+  --color-primary-600: #000000;
+  --surface: #ffffff;
+  --bg: #ffffff;
+  --bg-alt: #f2f2f2;
+  --text: #000000;
+  --muted: #1a1a1a;
+  --border: #000000;
+  --shadow-sm: 0 0 0 1px #000;
+  --shadow-md: 0 0 0 2px #000;
+  --shadow-lg: 0 0 0 2px #000;
+}

@@ -1,0 +1,231 @@
+/* ==========================================================================
+   components.css — UI-кит в стиле Госуслуг.
+   Имена классов совпадают с 1-м проектом, чтобы перенесённые JS-модули
+   (validation/calendar/calculator/stubs/main) работали без правок.
+   ========================================================================== */
+
+/* --- Кнопки --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 0.75rem 1.5rem;
+  min-height: 48px;
+  font-weight: 700;
+  font-size: var(--fs-body);
+  border-radius: var(--radius-md);
+  border: 2px solid transparent;
+  transition: background var(--t-fast), color var(--t-fast), border-color var(--t-fast), transform var(--t-fast);
+  line-height: 1.2;
+}
+.btn:active { transform: translateY(1px); }
+
+.btn--primary { background: var(--gu-blue); color: #fff; }
+.btn--primary:hover { background: var(--gu-blue-600); color: #fff; text-decoration: none; }
+
+.btn--secondary { background: var(--gu-blue-050); color: var(--gu-blue); }
+.btn--secondary:hover { background: #dce7ff; color: var(--gu-blue-600); text-decoration: none; }
+
+.btn--ghost { background: transparent; color: var(--gu-blue); border-color: var(--border); }
+.btn--ghost:hover { border-color: var(--gu-blue); color: var(--gu-blue); text-decoration: none; }
+
+.btn--danger { background: var(--gu-red); color: #fff; }
+.btn--danger:hover { background: #d62f39; color: #fff; text-decoration: none; }
+
+.btn--block { width: 100%; }
+.btn--sm { min-height: 40px; padding: 0.5rem 1rem; font-size: var(--fs-small); }
+.btn--lg { min-height: 56px; padding: 0.9rem 2rem; font-size: 1.0625rem; }
+.btn--pill { border-radius: var(--radius-pill); }
+.btn[disabled] { opacity: 0.55; cursor: not-allowed; pointer-events: none; }
+.btn .icon { width: 20px; height: 20px; }
+
+/* --- Поля ввода --- */
+.field { margin-bottom: var(--space-4); }
+.field__label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+  font-size: var(--fs-small);
+}
+.field__label .req { color: var(--gu-red); }
+
+.input, .select, .textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  min-height: 48px;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: border-color var(--t-fast), box-shadow var(--t-fast);
+}
+.input:focus, .select:focus, .textarea:focus {
+  outline: none;
+  border-color: var(--gu-blue);
+  box-shadow: 0 0 0 4px var(--gu-blue-050);
+}
+.textarea { min-height: 120px; resize: vertical; }
+.input[disabled], .select[disabled] { background: var(--bg-alt); cursor: not-allowed; }
+
+.field.is-invalid .input,
+.field.is-invalid .select,
+.field.is-invalid .textarea {
+  border-color: var(--gu-red);
+  box-shadow: 0 0 0 4px var(--error-bg);
+}
+.field__error { display: none; color: var(--gu-red); font-size: var(--fs-small); margin-top: var(--space-1); }
+.field.is-invalid .field__error { display: block; }
+.field__hint { color: var(--muted); font-size: var(--fs-small); margin-top: var(--space-1); }
+
+.choice { display: flex; align-items: flex-start; gap: var(--space-2); margin-bottom: var(--space-2); cursor: pointer; }
+.choice input { margin-top: 3px; width: 20px; height: 20px; accent-color: var(--gu-blue); }
+
+/* --- Карточки --- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--t-base), transform var(--t-base);
+}
+.card--link { cursor: pointer; }
+.card--link:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); text-decoration: none; }
+
+/* Плитка услуги (в стиле Госуслуг) */
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--t-base), transform var(--t-base);
+  height: 100%;
+}
+.tile:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); text-decoration: none; }
+.tile__icon {
+  width: 56px; height: 56px;
+  display: grid; place-items: center;
+  background: var(--gu-blue-050);
+  color: var(--gu-blue);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-2);
+}
+.tile__icon .icon { width: 30px; height: 30px; }
+.tile h3 { color: var(--text); }
+.tile p { color: var(--muted); font-size: var(--fs-small); flex: 1; }
+.tile__more { color: var(--gu-blue); font-weight: 700; display: inline-flex; align-items: center; gap: var(--space-1); }
+
+/* --- Бейджи --- */
+.badge {
+  display: inline-flex; align-items: center; gap: var(--space-1);
+  padding: 0.25rem 0.75rem; border-radius: var(--radius-pill);
+  font-size: var(--fs-small); font-weight: 700;
+}
+.badge--success { background: var(--success-bg); color: var(--success); }
+.badge--warning { background: var(--warning-bg); color: var(--warning); }
+.badge--error { background: var(--error-bg); color: var(--error); }
+.badge--info { background: var(--info-bg); color: var(--info); }
+
+/* --- Хлебные крошки --- */
+.breadcrumbs { display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: var(--fs-small); color: var(--muted); padding-block: var(--space-4); }
+.breadcrumbs li::after { content: '/'; margin-left: var(--space-2); color: var(--border); }
+.breadcrumbs li:last-child::after { content: ''; }
+.breadcrumbs a { color: var(--muted); }
+
+/* --- Табы --- */
+.tabs__list { display: flex; flex-wrap: wrap; gap: var(--space-2); border-bottom: 2px solid var(--border); margin-bottom: var(--space-5); }
+.tabs__btn { padding: 0.75rem 1rem; font-weight: 700; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -2px; }
+.tabs__btn[aria-selected='true'] { color: var(--gu-blue); border-bottom-color: var(--gu-blue); }
+.tabs__panel[hidden] { display: none; }
+
+/* --- Аккордеон --- */
+.accordion__item { border: 1px solid var(--border); border-radius: var(--radius-md); margin-bottom: var(--space-3); background: var(--surface); overflow: hidden; }
+.accordion__header { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); padding: var(--space-4); font-weight: 700; text-align: left; color: var(--text); }
+.accordion__header .chevron { transition: transform var(--t-base); flex-shrink: 0; color: var(--gu-blue); }
+.accordion__header[aria-expanded='true'] .chevron { transform: rotate(180deg); }
+.accordion__body { padding: 0 var(--space-4) var(--space-4); color: var(--muted); }
+.accordion__body[hidden] { display: none; }
+
+/* --- Модальное окно --- */
+.modal { position: fixed; inset: 0; z-index: var(--z-modal); display: grid; place-items: center; padding: var(--space-4); background: rgba(13, 30, 74, 0.5); animation: fade-in var(--t-base); }
+.modal[hidden] { display: none; }
+.modal__dialog { background: var(--surface); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); width: 100%; max-width: 480px; padding: var(--space-6); animation: pop-in var(--t-base); }
+.modal__head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); margin-bottom: var(--space-4); }
+.modal__close { width: 40px; height: 40px; border-radius: var(--radius-md); display: grid; place-items: center; color: var(--muted); }
+.modal__close:hover { background: var(--bg-alt); color: var(--text); }
+
+/* --- Тосты --- */
+.toast-stack { position: fixed; right: var(--space-4); bottom: var(--space-4); z-index: var(--z-toast); display: flex; flex-direction: column; gap: var(--space-2); max-width: 380px; }
+.toast { display: flex; align-items: flex-start; gap: var(--space-2); padding: var(--space-3) var(--space-4); background: var(--surface); border-left: 4px solid var(--info); border-radius: var(--radius-md); box-shadow: var(--shadow-md); animation: slide-in var(--t-base); }
+.toast--success { border-left-color: var(--success); }
+.toast--error { border-left-color: var(--error); }
+.toast--warning { border-left-color: var(--warning); }
+.toast__icon { flex-shrink: 0; margin-top: 2px; font-weight: 700; }
+
+/* --- Спиннер --- */
+.spinner { width: 18px; height: 18px; border: 2.5px solid rgba(255,255,255,.5); border-top-color: #fff; border-radius: 50%; animation: spin .7s linear infinite; }
+
+/* --- Тег «прототип» --- */
+.proto-tag { display: inline-flex; align-items: center; gap: var(--space-1); font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--warning); background: var(--warning-bg); padding: 2px var(--space-2); border-radius: var(--radius-sm); }
+
+/* ==========================================================================
+   Подсказки: инфо-иконка + тултип-бабл
+   ========================================================================== */
+.hint {
+  display: inline-grid;
+  place-items: center;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  color: var(--gu-blue);
+  background: var(--gu-blue-050);
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+.hint:hover { background: #dce7ff; }
+.hint .icon { width: 15px; height: 15px; }
+.hint-wrap { position: relative; display: inline-flex; }
+
+.tooltip {
+  position: absolute;
+  z-index: var(--z-tooltip);
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 260px;
+  background: #12203f;
+  color: #fff;
+  font-size: var(--fs-small);
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  animation: fade-in var(--t-fast);
+}
+.tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%; left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #12203f;
+}
+.tooltip[data-pos='bottom'] { bottom: auto; top: calc(100% + 10px); }
+.tooltip[data-pos='bottom']::after { top: auto; bottom: 100%; border-top-color: transparent; border-bottom-color: #12203f; }
+.tooltip[hidden] { display: none; }
+
+/* --- Анимации --- */
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pop-in { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes slide-in { from { opacity: 0; transform: translateX(30px); } to { opacity: 1; transform: translateX(0); } }
+.reveal { opacity: 0; transform: translateY(16px); animation: reveal-up .5s ease forwards; }
+@keyframes reveal-up { to { opacity: 1; transform: translateY(0); } }

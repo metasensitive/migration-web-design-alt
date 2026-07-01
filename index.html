@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="title.home">Отделение по вопросам миграции УМВД России по г. Омску</title>
+  <meta name="description" content="Портал миграционных госуслуг: подача заявлений, запись на приём, проверка статуса, калькулятор пошлин." />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="skip">Перейти к содержимому</a>
+
+  <!-- Инфо-баннер -->
+  <div class="info-banner" data-info-banner>
+    <div class="container">
+      <svg class="icon info-banner__icon" width="18" height="18" aria-hidden="true"><use href="#info" /></svg>
+      <span class="info-banner__text" data-i18n="infobanner.text">Это учебный прототип для практики ПМ.08 — не официальный сайт госуслуг.</span>
+      <button class="info-banner__close" type="button" data-info-close data-i18n-aria="infobanner.close" aria-label="Скрыть уведомление">
+        <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#close" /></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Топ-бар -->
+  <div class="topbar">
+    <div class="container">
+      <span class="topbar__info" data-i18n="topbar.phone">Горячая линия: 8 (3812) 00-00-00</span>
+      <div class="topbar__tools">
+        <button class="contrast-toggle" type="button" aria-pressed="false">
+          <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#globe" /></svg>
+          <span data-i18n="topbar.contrast">Версия для слабовидящих</span>
+        </button>
+        <button class="mic-btn contrast-toggle" type="button" data-voice data-i18n-aria="topbar.voice" aria-label="Голосовое управление (прототип)">
+          <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#mic" /></svg>
+        </button>
+        <div class="lang-switch" role="group" data-i18n-aria="lang.aria" aria-label="Выбор языка">
+          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__main">
+      <a class="brand" href="index.html" aria-label="Отделение по вопросам миграции">
+        <svg class="brand__emblem" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="11" fill="#0d4cd3" />
+          <path d="M13 22c4 0 6-3 9-3s4 2 9-1c-2 7-6 10-9 10s-7-2-9-6z" fill="#fff" />
+          <path d="M13 22c4 0 6-3 9-3s4 2 9-1c0-1 0-2-.3-3-4 2-5 1-8.7 1s-6 3-9 3c0 1 0 2 0 2z" fill="#ee3d48" />
+        </svg>
+        <span class="brand__text">
+          <span class="brand__title" data-i18n="brand.title">Отделение по вопросам миграции</span>
+          <span class="brand__sub" data-i18n="brand.sub">УМВД России по г. Омску</span>
+        </span>
+      </a>
+
+      <form class="header__search" role="search" data-search-form>
+        <input class="input" type="search" data-i18n-ph="search.ph" data-i18n-aria="search.aria" placeholder="Поиск услуг и информации" aria-label="Поиск по сайту" />
+        <button type="submit" aria-label="Найти">
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#search" /></svg>
+        </button>
+      </form>
+
+      <div class="header__actions">
+        <a class="btn btn--secondary btn--sm btn--pill" href="pages/account.html">
+          <svg class="icon" aria-hidden="true"><use href="#login" /></svg> <span data-i18n="login">Войти</span>
+        </a>
+        <button class="nav-toggle" type="button" data-i18n-aria="menu.aria" aria-label="Меню" aria-expanded="false" aria-controls="main-nav">
+          <svg class="icon" aria-hidden="true"><use href="#menu" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="header__nav">
+      <div class="container">
+        <nav class="nav" id="main-nav" data-i18n-aria="nav.aria" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html" aria-current="page" data-i18n="nav.home">Главная</a></li>
+            <li><a class="nav__link" href="pages/application.html" data-i18n="nav.application">Подать заявление</a></li>
+            <li><a class="nav__link" href="pages/appointment.html" data-i18n="nav.appointment">Запись на приём</a></li>
+            <li><a class="nav__link" href="pages/status.html" data-i18n="nav.status">Проверка статуса</a></li>
+            <li><a class="nav__link" href="pages/calculator.html" data-i18n="nav.calculator">Калькулятор пошлин</a></li>
+            <li><a class="nav__link" href="pages/account.html" data-i18n="nav.account">Личный кабинет</a></li>
+            <li><a class="nav__link" href="pages/faq.html" data-i18n="nav.faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Слайдер ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="slider" data-slider aria-roledescription="carousel" aria-label="Промо-баннеры">
+          <div class="slider__track">
+            <!-- Слайд 1: баннер ВНЖ (картинку кладёт пользователь: assets/img/vnj-banner.jpg) -->
+            <div class="slide slide--image" role="group" aria-roledescription="slide">
+              <a href="pages/faq.html" aria-label="Как получить ВНЖ — инструкция">
+                <img src="assets/img/vnj-banner.jpg" data-i18n-alt="slide1.alt" alt="Как получить ВНЖ в РФ — пошаговая инструкция" />
+              </a>
+            </div>
+            <!-- Слайд 2 -->
+            <div class="slide slide--css slide--blue" role="group" aria-roledescription="slide">
+              <div class="slide__inner">
+                <h2 data-i18n="slide2.title">Запись на приём онлайн</h2>
+                <p data-i18n="slide2.text">Выберите удобные дату и время визита без очередей.</p>
+                <a class="btn btn--lg" href="pages/appointment.html" style="background:#fff;color:var(--gu-blue)"><span data-i18n="slide2.btn">Записаться</span></a>
+              </div>
+              <svg class="slide__deco icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#calendar" /></svg>
+            </div>
+            <!-- Слайд 3 -->
+            <div class="slide slide--css slide--teal" role="group" aria-roledescription="slide">
+              <div class="slide__inner">
+                <h2 data-i18n="slide3.title">Проверка статуса заявления</h2>
+                <p data-i18n="slide3.text">Отслеживайте рассмотрение по трек-номеру из расписки.</p>
+                <a class="btn btn--lg" href="pages/status.html" style="background:#fff;color:#0b7285"><span data-i18n="slide3.btn">Проверить</span></a>
+              </div>
+              <svg class="slide__deco icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#search" /></svg>
+            </div>
+          </div>
+          <button class="slider__arrow slider__arrow--prev" type="button" data-i18n-aria="slider.prev" aria-label="Предыдущий слайд"><svg class="icon" aria-hidden="true"><use href="#chevron-left" /></svg></button>
+          <button class="slider__arrow slider__arrow--next" type="button" data-i18n-aria="slider.next" aria-label="Следующий слайд"><svg class="icon" aria-hidden="true"><use href="#chevron-right" /></svg></button>
+          <div class="slider__dots" role="tablist" aria-label="Навигация по слайдам"></div>
+        </div>
+
+        <!-- Быстрая проверка статуса -->
+        <div class="quick-status">
+          <form role="search" action="pages/status.html" method="get">
+            <label class="sr-only" for="q-track">Трек-номер</label>
+            <input class="input" id="q-track" name="track" type="text" data-i18n-ph="hero.search.ph" placeholder="Введите трек-номер заявления" />
+            <button class="btn btn--primary" type="submit"><svg class="icon" aria-hidden="true"><use href="#search" /></svg> <span data-i18n="status.check">Проверить</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Услуги (плитки) ===== -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2 class="mb-4" data-i18n="home.services.title">Электронные услуги</h2>
+        <div class="tiles">
+          <a class="tile reveal-on-scroll" href="pages/application.html">
+            <span class="tile__icon"><svg class="icon" aria-hidden="true"><use href="#doc" /></svg></span>
+            <h3 data-i18n="home.svc.app.title">Подача заявлений</h3>
+            <p data-i18n="home.svc.app.desc">Анкеты на РВП, ВНЖ, гражданство и патент. Пошаговое заполнение с проверкой полей.</p>
+            <span class="tile__more"><span data-i18n="common.more">Подробнее</span> <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#arrow-right" /></svg></span>
+          </a>
+          <a class="tile reveal-on-scroll" href="pages/appointment.html">
+            <span class="tile__icon"><svg class="icon" aria-hidden="true"><use href="#calendar" /></svg></span>
+            <h3 data-i18n="home.svc.appt.title">Запись на приём</h3>
+            <p data-i18n="home.svc.appt.desc">Выберите удобную дату и время визита в отделение в интерактивном календаре.</p>
+            <span class="tile__more"><span data-i18n="common.more">Подробнее</span> <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#arrow-right" /></svg></span>
+          </a>
+          <a class="tile reveal-on-scroll" href="pages/status.html">
+            <span class="tile__icon"><svg class="icon" aria-hidden="true"><use href="#search" /></svg></span>
+            <h3 data-i18n="home.svc.status.title">Проверка статуса</h3>
+            <p data-i18n="home.svc.status.desc">Отслеживайте этап рассмотрения заявления по трек-номеру из расписки.</p>
+            <span class="tile__more"><span data-i18n="common.more">Подробнее</span> <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#arrow-right" /></svg></span>
+          </a>
+          <a class="tile reveal-on-scroll" href="pages/calculator.html">
+            <span class="tile__icon"><svg class="icon" aria-hidden="true"><use href="#calc" /></svg></span>
+            <h3 data-i18n="home.svc.calc.title">Калькулятор пошлин</h3>
+            <p data-i18n="home.svc.calc.desc">Рассчитайте размер госпошлины по выбранной услуге перед оплатой.</p>
+            <span class="tile__more"><span data-i18n="common.more">Подробнее</span> <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#arrow-right" /></svg></span>
+          </a>
+          <a class="tile reveal-on-scroll" href="pages/account.html">
+            <span class="tile__icon"><svg class="icon" aria-hidden="true"><use href="#user" /></svg></span>
+            <h3 data-i18n="home.svc.account.title">Личный кабинет</h3>
+            <p data-i18n="home.svc.account.desc">История заявлений, статусы, записи на приём и уведомления в одном месте.</p>
+            <span class="tile__more"><span data-i18n="common.more">Подробнее</span> <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#arrow-right" /></svg></span>
+          </a>
+          <a class="tile reveal-on-scroll" href="pages/faq.html">
+            <span class="tile__icon"><svg class="icon" aria-hidden="true"><use href="#help" /></svg></span>
+            <h3 data-i18n="home.svc.faq.title">Вопросы и ответы</h3>
+            <p data-i18n="home.svc.faq.desc">Частые вопросы и виртуальный помощник, отвечающий в режиме чата.</p>
+            <span class="tile__more"><span data-i18n="common.more">Подробнее</span> <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#arrow-right" /></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Жизненные ситуации ===== -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2 class="mb-4" data-i18n="home.situations.title">Жизненные ситуации</h2>
+        <div class="situations">
+          <a class="situation" href="pages/faq.html"><svg class="icon" aria-hidden="true"><use href="#shield" /></svg> <span data-i18n="sit.vnj">Получение ВНЖ</span></a>
+          <a class="situation" href="pages/application.html"><svg class="icon" aria-hidden="true"><use href="#doc" /></svg> <span data-i18n="sit.rvp">Оформление РВП</span></a>
+          <a class="situation" href="pages/calculator.html"><svg class="icon" aria-hidden="true"><use href="#briefcase" /></svg> <span data-i18n="sit.work">Работа для иностранцев</span></a>
+          <a class="situation" href="pages/faq.html"><svg class="icon" aria-hidden="true"><use href="#passport" /></svg> <span data-i18n="sit.citizenship">Приём в гражданство</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Схема подачи (шаги) ===== -->
+    <section class="section" style="background:var(--surface)">
+      <div class="container">
+        <h2 class="text-center mb-2" data-i18n="home.scheme.title">Схема подачи документов</h2>
+        <p class="text-center text-muted mb-6" data-i18n="home.scheme.subtitle">Четыре простых шага от заявления до получения документа</p>
+        <div class="steps">
+          <div class="step reveal-on-scroll"><div class="step__num">1</div><h4 data-i18n="home.step1.title">Заполните анкету</h4><p data-i18n="home.step1.desc">Онлайн-форма с подсказками и проверкой данных</p></div>
+          <div class="step reveal-on-scroll"><div class="step__num">2</div><h4 data-i18n="home.step2.title">Запишитесь на приём</h4><p data-i18n="home.step2.desc">Выберите дату и время визита в отделение</p></div>
+          <div class="step reveal-on-scroll"><div class="step__num">3</div><h4 data-i18n="home.step3.title">Оплатите пошлину</h4><p data-i18n="home.step3.desc">Рассчитайте сумму и оплатите онлайн</p></div>
+          <div class="step reveal-on-scroll"><div class="step__num">4</div><h4 data-i18n="home.step4.title">Получите документ</h4><p data-i18n="home.step4.desc">Отслеживайте статус по трек-номеру</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Сроки ===== -->
+    <section class="section">
+      <div class="container">
+        <h2 class="mb-4" data-i18n="home.terms.title">Сроки рассмотрения заявлений</h2>
+        <div class="cols-3">
+          <div class="card">
+            <span class="badge badge--info"><svg class="icon" width="14" height="14" aria-hidden="true"><use href="#clock" /></svg> <span data-i18n="home.term.rvp.badge">до 60 дней</span></span>
+            <h3 class="mt-4">
+              <span data-i18n="home.term.rvp.title">РВП</span>
+              <span class="hint-wrap"><button class="hint" type="button" aria-label="Подсказка"><svg class="icon" aria-hidden="true"><use href="#info" /></svg></button><span class="tooltip" role="tooltip" hidden data-i18n="hint.rvp">РВП — разрешение на временное проживание.</span></span>
+            </h3>
+            <p class="text-muted" data-i18n="home.term.rvp.desc">Разрешение на временное проживание</p>
+          </div>
+          <div class="card">
+            <span class="badge badge--info"><svg class="icon" width="14" height="14" aria-hidden="true"><use href="#clock" /></svg> <span data-i18n="home.term.vnj.badge">до 4 месяцев</span></span>
+            <h3 class="mt-4">
+              <span data-i18n="home.term.vnj.title">ВНЖ</span>
+              <span class="hint-wrap"><button class="hint" type="button" aria-label="Подсказка"><svg class="icon" aria-hidden="true"><use href="#info" /></svg></button><span class="tooltip" role="tooltip" hidden data-i18n="hint.vnj">ВНЖ — вид на жительство.</span></span>
+            </h3>
+            <p class="text-muted" data-i18n="home.term.vnj.desc">Вид на жительство в РФ</p>
+          </div>
+          <div class="card">
+            <span class="badge badge--info"><svg class="icon" width="14" height="14" aria-hidden="true"><use href="#clock" /></svg> <span data-i18n="home.term.patent.badge">до 10 дней</span></span>
+            <h3 class="mt-4">
+              <span data-i18n="home.term.patent.title">Патент</span>
+              <span class="hint-wrap"><button class="hint" type="button" aria-label="Подсказка"><svg class="icon" aria-hidden="true"><use href="#info" /></svg></button><span class="tooltip" role="tooltip" hidden data-i18n="hint.patent">Патент — разрешение на работу.</span></span>
+            </h3>
+            <p class="text-muted" data-i18n="home.term.patent.desc">Разрешение на трудовую деятельность</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h4 data-i18n="brand.title">Отделение по вопросам миграции</h4>
+          <p data-i18n="footer.about.text">УМВД России по г. Омску. Электронные государственные услуги в сфере миграции.</p>
+          <p data-i18n-html="footer.address"><strong>Адрес:</strong> г. Омск, ул. Примерная, д. 1</p>
+          <p data-i18n-html="footer.phone"><strong>Телефон:</strong> 8 (3812) 00-00-00</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.col.services">Услуги</h4>
+          <ul>
+            <li><a href="pages/application.html" data-i18n="nav.application">Подать заявление</a></li>
+            <li><a href="pages/appointment.html" data-i18n="nav.appointment">Запись на приём</a></li>
+            <li><a href="pages/status.html" data-i18n="nav.status">Проверка статуса</a></li>
+            <li><a href="pages/calculator.html" data-i18n="nav.calculator">Калькулятор пошлин</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.col.info">Информация</h4>
+          <ul>
+            <li><a href="pages/faq.html" data-i18n="nav.faq">Вопросы и ответы</a></li>
+            <li><a href="pages/account.html" data-i18n="nav.account">Личный кабинет</a></li>
+            <li><a href="#" data-i18n="footer.workmode">Режим работы</a></li>
+            <li><a href="#" data-i18n="footer.contacts">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n-html="footer.copy">© <span data-year>2026</span> УМВД России по г. Омску. Все права защищены.</span>
+        <span data-i18n="footer.disclaimer">Учебный проект (практика ПМ.08). Не является официальным сайтом.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Приветственный поп-ап -->
+  <div class="modal" data-welcome hidden>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+      <div class="modal__head">
+        <h3 id="welcome-title" data-i18n="welcome.title">Добро пожаловать!</h3>
+        <button class="modal__close" type="button" data-welcome-close aria-label="Закрыть"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#close" /></svg></button>
+      </div>
+      <p class="text-muted" data-i18n="welcome.subtitle">Коротко о том, что можно сделать на портале:</p>
+      <div class="welcome__list">
+        <div class="welcome__item"><svg class="icon" aria-hidden="true"><use href="#doc" /></svg> <span data-i18n="welcome.i1">Подать заявление на РВП, ВНЖ или патент онлайн</span></div>
+        <div class="welcome__item"><svg class="icon" aria-hidden="true"><use href="#calendar" /></svg> <span data-i18n="welcome.i2">Записаться на приём в удобные дату и время</span></div>
+        <div class="welcome__item"><svg class="icon" aria-hidden="true"><use href="#search" /></svg> <span data-i18n="welcome.i3">Проверить статус заявления по трек-номеру</span></div>
+        <div class="welcome__item"><svg class="icon" aria-hidden="true"><use href="#calc" /></svg> <span data-i18n="welcome.i4">Рассчитать госпошлину в калькуляторе</span></div>
+      </div>
+      <div class="welcome__foot">
+        <label class="choice" style="margin:0"><input type="checkbox" data-welcome-dontshow checked /> <span data-i18n="welcome.dontshow">Больше не показывать</span></label>
+        <button class="btn btn--primary" type="button" data-welcome-ok data-i18n="welcome.ok">Понятно, начать</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Чат-бот -->
+  <button class="chat-fab" type="button" data-chat-fab aria-expanded="false" data-i18n-aria="chat.open" aria-label="Открыть чат с помощником">
+    <svg class="icon" aria-hidden="true"><use href="#chat" /></svg>
+  </button>
+  <div class="chat-panel" data-chat-panel hidden>
+    <div class="chat-panel__head">
+      <h4><span data-i18n="chat.title">Виртуальный помощник</span> <span class="proto-tag" data-i18n="proto.tag">прототип</span></h4>
+      <button type="button" data-chat-close data-i18n-aria="chat.close" aria-label="Закрыть чат" style="color:#fff"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#close" /></svg></button>
+    </div>
+    <div class="chat-log"></div>
+    <div class="chat-suggestions">
+      <button type="button" data-key="1" data-i18n="chat.q1">Как записаться на приём?</button>
+      <button type="button" data-key="2" data-i18n="chat.q2">Какие документы нужны для РВП?</button>
+      <button type="button" data-key="3" data-i18n="chat.q3">Сколько стоит госпошлина?</button>
+      <button type="button" data-key="4" data-i18n="chat.q4">Как проверить статус заявления?</button>
+    </div>
+  </div>
+
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/i18n-dict.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/slider.js"></script>
+  <script src="assets/js/hints.js"></script>
+  <script src="assets/js/stubs.js"></script>
+</body>
+</html>
